@@ -215,13 +215,13 @@ TBA
 
 <div id="talk-masato-koashi" class="talk-entry talk-detail" markdown="1">
 
-#### TBA
+#### Asymptotically tight security proof of quantum key distribution based on phase error correction
 {: .talk-title }
 
 Masato Koashi · The University of Tokyo
 {: .talk-byline }
 
-TBA
+There are two major approaches to proving the security of quantum key distribution (QKD). One is a "direct" approach that quantifies the correlation between the final key possessed by one party (Alice) and the adversary (Eve). The other approach, which is the main topic of this talk, is based on estimating the feasibility of a complementary task that could have been performed by Alice and the other party, Bob, with no direct reference to Eve. The latter approach is quite intuitive, and finite-key-size security is derived by analyzing the statistics of a well-defined virtual protocol. While this feature has led to the "first" comprehensive security proofs for many QKD protocols, its heuristic nature also means that the derived key rates are often lower than expected. Here, we explain an improvement in the proof technique to remedy this drawback and achieve finite-size key rates that are optimal in the asymptotic limit of long communication times.
 
 </div>
 

@@ -203,13 +203,13 @@ We will present our findings regarding the protocols and applications we have re
 
 <div id="talk-eliott-mamon" class="talk-entry talk-detail" markdown="1">
 
-#### TBA
+#### Orbit dimensions and resources in bosonic systems
 {: .talk-title }
 
 Eliott Mamon · LIP6, CNRS, Sorbonne University
 {: .talk-byline }
 
-TBA
+In this talk, we study the dimension of the manifold of quantum states (called orbit) that a given bosonic state can reach under linear or quadratic Hamiltonian evolutions. That is, we investigate how many directions in the Hilbert space a state can explore in these sub-universal but experimentally relevant regimes. We begin by introducing the framework studied and layout out its mental picture. We then showcase a simple way to compute orbit dimensions, and we illustrate how these topological quantities can reveal important insights into the structure of attainable state spaces (e.g., boson bunching does not increase the number of accessible directions, no-gos for logical CNOTs, ...). Next, we propose ways to estimate (or at least, lower bound) these orbit dimensions using homodyne/heterodyne measurements on pure states, or photon counters on two copies of general states. We then explore relations between such concepts of orbit dimensions and existing resources of quantum optics, namely *P*-nonclassicality and non-Gaussianity. More precisely, we show an equivalence between minimal orbit dimension (under displaced-passive, and Gaussian unitaries respectively), and the free pure states in these resource theories. Lastly, we discuss the relation between orbit dimensions (under passive unitaries) and "genuine" (i.e. mode basis independent) entanglement. In this regard, we show how the proposed linear-optical experimental framework can be used to certify the genuine entanglement of some states, in a way that is target-free and that can be efficient (no full tomography required). This talk is based on Phys. Rev. A 114, 052415 (2026), and on ongoing work.
 
 </div>
 

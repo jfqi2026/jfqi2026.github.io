@@ -1262,6 +1262,47 @@ nav[data-toggle="toc"] {
   border-radius: 8px;
 }
 
+.lunch-guide {
+  h3 {
+    margin: 1.75rem 0 0.5rem;
+    font-size: 1.25rem;
+    font-weight: 600;
+  }
+
+  dt {
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--global-divider-color);
+  }
+
+  dt [lang="ja"] {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 400;
+  }
+
+  dd {
+    margin: 0.25rem 0 0;
+    padding-bottom: 0.75rem;
+  }
+
+  @media (min-width: 576px) {
+    dl {
+      display: grid;
+      grid-template-columns: 35% 1fr;
+    }
+
+    dt {
+      padding: 0.75rem 1.25rem 0.75rem 0;
+    }
+
+    dd {
+      margin: 0;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--global-divider-color);
+    }
+  }
+}
+
 .endorsement-logos {
   display: flex;
   flex-wrap: wrap;

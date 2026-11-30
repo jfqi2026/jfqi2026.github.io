@@ -35,7 +35,6 @@ nav_order: 4
 - Camiel Meijer
 - Mehdi Mhalla
 - Ryo Mikami
-- Pérola Milman
 - Yuichi Mori
 - Mio Murao
 - Quan Muyao

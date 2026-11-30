@@ -168,13 +168,13 @@ The time-frequency modes of light form a collection of quantum harmonic oscillat
 
 <div id="talk-marii-koyama" class="talk-entry talk-detail" markdown="1">
 
-#### TBA
+#### Designing quantum optical switches for quantum interconnects
 {: .talk-title }
 
 Marii Koyama · Keio University
 {: .talk-byline }
 
-TBA
+This talk introduces the design of optical switches for hierarchical quantum interconnects, where photons can be routed locally or sent onward through the network. A conventional full-permutation switch used in classical networks can route any input to any specified output. However, for entanglement generation, photons from two nodes must reach the same Bell State Analyzer (BSA), and any available analyzer can serve the pair, and either photon can use either output port. Each switch point a photon traverses adds optical loss. I will present how the freedom to choose where photons meet allows us to minimize the number of switch points in a planar layout and reduce the number of stages photons traverse, hence reduce total loss. I will present an optimal design for fully paired-egress switches, where all output ports lead to BSAs, and extend the approach to hybrid switches, where some output ports lead to BSAs and others connect to the wider network.
 
 </div>
 
@@ -585,7 +585,7 @@ Shinnosuke Onishi · The University of Tokyo
 
 <div id="poster-lucas-porto" class="talk-entry talk-detail" markdown="1">
 
-### Non-signaling assistance in prepare-and-measure scenarios with classical communication
+### Can every set of incompatible measurements lead to genuine multipartite steering?
 {: .talk-title }
 
 Lucas Porto · LIP6, CNRS, Sorbonne University, NII

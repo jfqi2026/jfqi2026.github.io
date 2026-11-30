@@ -11,15 +11,15 @@ nav_order: 7
 
 ## Lunch near the workshop
 
-There are various walking distance good options for food near NII. Below, we list a few suggestions. Click on the name for their location with google maps
+These lunch spots are within walking distance of NII. Click a restaurant name to see its location on Google Maps.
 
 ### For larger groups
 
 [Uosakaba Pin](https://maps.app.goo.gl/npdbZGVpqXY2uoCP6) <span lang="ja">魚酒場ピン 神保町店</span>
-: Teshoku (standard Japanese set meal). A good choice for a bigger group.
+: Serves teishoku (standard Japanese set meals). A good choice for a bigger group.
 
 [Palaceside Building](https://maps.app.goo.gl/AWS6GToXLw347xrw9) <span lang="ja">パレスサイドビル</span>
-: The basement (B1) has various options, including soba, japanese curry, Chinese, Korean, Indian and Western food. Most restaurants sell takeaway bento boxes.
+: The basement (B1) has various options, including soba, Japanese curry, Chinese, Korean, Indian and Western food. Most restaurants sell takeaway bento boxes.
 
 [Tainan Hanten, Jimbocho](https://www.google.com/maps/search/?api=1&query=%E6%B3%B0%E5%8D%97%E9%A3%AF%E5%BA%97%20%E7%A5%9E%E4%BF%9D%E7%94%BA%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E4%B8%80%E3%83%84%E6%A9%8B2-6-2) <span lang="ja">泰南飯店 神保町店</span>
 : Taiwanese and Chinese lunch sets and noodles. The spacious dining room is a good choice for larger groups.

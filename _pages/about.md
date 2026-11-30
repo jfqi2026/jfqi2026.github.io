@@ -41,7 +41,7 @@ Information about the previous edition is available on the [JFQI 2023 website](h
 - [Akihito Soeda](https://www.nii.ac.jp/en/faculty/informatics/soeda_akihito/) (NII)
 - [Ivan Šupić](https://quantumsupic.github.io) (LIG, CNRS, University Grenoble Alpes)
 - [Ryuji Takagi](https://ryujitakagi.wordpress.com/) (The University of Tokyo)
-- [Zoe G. del Toro](https://zoegdt.github.io/) (LIP6, CNRS, Sorbonne University)
+- [Zoe G. del Toro](https://www.lip6.fr/actualite/personnes-fiche.php?ident=D2785) (LIP6, CNRS, Sorbonne University)
 - [Nicolas Treps](https://www.lkb.fr/multimodequantumoptics/about-the-team/people/nicolas-treps/) (LKB, CNRS, Sorbonne University)
 - [Rodney van Meter](https://quantum.keio.ac.jp/employees/rodney-van-meter/) (Keio University)
 - [Carlos Vieira](https://www.lip6.fr/actualite/personnes-fiche.php?ident=I2172) (Unicamp & LIP6, CNRS, Sorbonne University)
@@ -52,7 +52,7 @@ Information about the previous edition is available on the [JFQI 2023 website](h
 Contact emails: [jessica.bavaresco@lip6.fr](mailto:Jessica.Bavaresco@lip6.fr) and [marco.quintino@lip6.fr](mailto:Marco.Quintino@lip6.fr) <br><br>
 **Local organization support:** [Philippe Codognet](https://www.lip6.fr/actualite/personnes-fiche.php?ident=P1167) and [Akihito Soeda](https://www.nii.ac.jp/en/faculty/informatics/soeda_akihito/) <br>
 **Local administrative support:** Jade Tessier, Shiori Yagioka, and Toshie Sakakihara <br>
-**On-site conference support:** [Polina Chernyshova](https://www.lip6.fr/actualite/personnes-fiche.php?ident=D2890&LANG=en), [Maria Kvashchuk](https://www.lip6.fr/actualite/personnes-fiche.php?LANG=en&ident=D2859), [Thales G. Marrafon](https://quantum.nii.ac.jp/member.html), [Camiel Meijer](https://www.lip6.fr/actualite/personnes-fiche.php?ident=D2862), [Romain Piron](https://rpiron.github.io), [Lucas Porto](https://www.lip6.fr/actualite/personnes-fiche.php?ident=D2805), [Zoe G. del Toro](https://zoegdt.github.io/), and [Carlos Vieira](https://www.lip6.fr/actualite/personnes-fiche.php?ident=I2172) <br><br>
+**On-site conference support:** [Polina Chernyshova](https://www.lip6.fr/actualite/personnes-fiche.php?ident=D2890&LANG=en), [Maria Kvashchuk](https://www.lip6.fr/actualite/personnes-fiche.php?LANG=en&ident=D2859), [Thales G. Marrafon](https://quantum.nii.ac.jp/member.html), [Camiel Meijer](https://www.lip6.fr/actualite/personnes-fiche.php?ident=D2862), [Romain Piron](https://rpiron.github.io), [Lucas Porto](https://www.lip6.fr/actualite/personnes-fiche.php?ident=D2805), [Zoe G. del Toro](https://www.lip6.fr/actualite/personnes-fiche.php?ident=D2785), and [Carlos Vieira](https://www.lip6.fr/actualite/personnes-fiche.php?ident=I2172) <br><br>
 <!-- Website: [Marco Túlio Quintino](https://mtcq.github.io/) <br> -->
 
 **Funding:**

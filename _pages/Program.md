@@ -144,13 +144,13 @@ Efficiently learning the properties of quantum objects is one of the most promis
 
 <div id="talk-akihito-soeda" class="talk-entry talk-detail" markdown="1">
 
-#### TBA
+#### Surface code logical error rate and path fragment bound
 {: .talk-title }
 
 Akihito Soeda · NII
 {: .talk-byline }
 
-TBA
+In this presentation, we consider a single logical qubit encoded in a surface code of a given distance. This logical qubit undergoes several rounds of surface-code error correction. We assume a circuit-level noise model in which faults occur independently at distinct circuit locations. The logical error rate is defined as the probability that the corrected final logical readout differs from the prepared logical value. We assume a decoder that chooses a minimum-weight correction consistent with the observed syndrome on a weighted graph derived from the surface-code circuit and its possible faults. We prove that whenever decoding fails, the resulting error pattern on the graph contains what we call a “risky path fragment,” a subset of the edges of a path joining opposite boundaries that satisfies constraints imposed by the decoder. We then prove an upper bound on the probability that all edges of a given risky path fragment are present. This bound is expressed as an arguably simple function of the probabilities of the individual faults. We discuss how this bound can be used to obtain a certified bound on the logical error rate, avoiding Monte Carlo sampling altogether.
 
 </div>
 

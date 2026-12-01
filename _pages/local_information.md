@@ -13,7 +13,7 @@ nav_order: 7
 
 These lunch spots are within walking distance of NII. Click a restaurant name to see its location on Google Maps.
 
-### For larger groups
+### For larger groups (4–6 people)
 
 [Uosakaba Pin](https://maps.app.goo.gl/npdbZGVpqXY2uoCP6) <span lang="ja">魚酒場ピン 神保町店</span>
 : Serves teishoku (standard Japanese set meals). A good choice for a bigger group.
@@ -27,7 +27,7 @@ These lunch spots are within walking distance of NII. Click a restaurant name to
 [Terrace Square](https://maps.app.goo.gl/ZjSiD2ogmemU12dAA) <span lang="ja">テラススクエア</span>
 : Food court where restaurants share a seating area on the second floor (2F). Each person can choose from a different restaurant, and everyone can sit together.
 
-### For smaller groups
+### For smaller groups (2–3 people)
 
 [Sushi Wasabi](https://maps.app.goo.gl/ctF6NvgDtYKUkxwTA) <span lang="ja">神保町 すしわさび</span>
 : Sushi and kaisendon (a bowl of rice topped with fresh seafood). If you eat in, you may need to split into groups of four. For takeaway, queue beside the dine-in line and tell the staff you’d like a bento box.

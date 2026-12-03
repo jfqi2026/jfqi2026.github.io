@@ -55,6 +55,7 @@ nav_order: 4
 - Kento Samuel Soon
 - Ivan Šupić
 - Ryuji Takagi
+- Yuya Tanaka
 - Theerapat Tansuwannont
 - Ryosuke Torikai
 - Zoe G. del Toro
